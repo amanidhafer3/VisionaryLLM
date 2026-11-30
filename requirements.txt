@@ -1,0 +1,5 @@
+streamlit>=1.52
+huggingface-hub
+pandas
+Pillow
+python-dotenv
